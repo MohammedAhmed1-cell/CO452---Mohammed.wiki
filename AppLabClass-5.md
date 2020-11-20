@@ -82,3 +82,22 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 * Stock manager provide access to the Stock ArrayList
+
+* Stock app is connected to the stock manager, stock demo, product, input reader and program, so that the app can work.
+
+* The program can be accessed by clicking void main to access the application and seeing the options to with the products.
+
+* Stock app contains most of the methods to create the app on program and add the options to with your products.
+
+* The stock app is also used to get the providing from the stock imager which also has the methods/functions to help the program work.
+
+* Through out the stock app and stock manager I added the options to add, print all, deliver, sell, remove,   re-stock, low stock, search and quit. 
+
+* The Input reader, reads the the text that you inputed in the terminal.
+
+* The stock manager is just to manage the stock which is inside.
+
+* The stock demo is a representation of how the products are solded, delivered, etc.
+
+* In addition the program also runs a instance of the stock app class because most the methods are being operated.
+
