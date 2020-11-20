@@ -57,23 +57,23 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Added product | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | Added product | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | Added product | |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Added product | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Added product | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | Added new product then duplicated it |  |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Added product 116 | |
+| 08 | Remove Product | id = 113| Product removed | Removed product from the list | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Did remove the product | |
+| 10 | Print All Products | Print Chosen | 4 products listed | Manage to get see all 4 products but there was only 5 left | |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Added 8 to 112 | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | -4 was taken away | |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | Sold 6 quantities of product 112 | |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Printed the stock level of 10 to product 112 | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | Searched for the word Samsung | |
+| 17 | Low Stock | amount = 2 | 3 Products Listed | Low stock did not work | |
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
