@@ -93,3 +93,5 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 * My terminal works with the system print method so that all the things are printed when typing on the terminal.
 
+* The stock app provides access to the options for the menu when starting the terminal and the stock manager, also helps the stock app to make the methods work in the terminal.
+
