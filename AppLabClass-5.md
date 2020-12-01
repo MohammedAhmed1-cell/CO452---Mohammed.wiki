@@ -65,7 +65,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | Added new product then duplicated it |  |
 | 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Added product 116 | |
 | 08 | Remove Product | id = 113| Product removed | Removed product from the list | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Did remove the product | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Product was not on the list | |
 | 10 | Print All Products | Print Chosen | 4 products listed | Manage to get see all 4 products but there was only 5 left | |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Added 8 to 112 | |
 | 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | -4 was taken away | |
