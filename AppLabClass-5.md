@@ -53,6 +53,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 ![UML: Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Class%20Diagram1.jpg)   
 ## Testing
 
+![](https://github.com/MohammedAhmed1-cell/CO452---Mohammed/blob/master/app05-stock/Screenshot%202020-11-30%20at%2011.30.55.png)
+
 ### Black Box Testing (10 marks)
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
