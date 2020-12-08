@@ -2,8 +2,7 @@
 *[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
 *[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
-*The student should replace this description with a full description of the completed game* 
- https://github.com/MohammedAhmed1-cell/CO452---Mohammed/blob/master/App%2006/Screenshot%202020-12-08%20at%2011.20.58.png  
+*The student should replace this description with a full description of the completed game* ![](https://github.com/MohammedAhmed1-cell/CO452---Mohammed/blob/master/App%2006/Screenshot%202020-12-08%20at%2011.20.58.png)
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
 * [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
