@@ -50,5 +50,10 @@ These walkthroughs should include*
 ![Example Game](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-01.jpg)
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
+
+1. There was an error message when typing 'Go'
+
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+
+1. The 'Go' command was coming up as an error, but I managed to change it.
