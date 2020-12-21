@@ -54,3 +54,11 @@ These walkthroughs should include*
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
 
 1. The 'Go' command was coming up as an error, but I managed to change it.
+
+2. There can be improved and detailed dialogue.
+
+3. Spacing of the words can be clearer to the player.
+
+4. Special commands in rooms.
+
+5. A command look, so you can see what and what your not carrying in various places.
