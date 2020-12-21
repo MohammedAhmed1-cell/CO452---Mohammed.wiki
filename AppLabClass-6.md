@@ -3,12 +3,9 @@
 *[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
 ## Description (10 Marks)
 *The student should replace this description with a full description of the completed game* 
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
-* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
-* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
-* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
+
+This is a game about a simple objective to kill the king, that has raised ruin and rage amongst the big city that one was full of life. You will start at your safe-house and will have to go to the bank in order to get some money and with that money you will have to buy items in order to defeat the king and also included in the game is a hidden blade. You can get the item at the start and you will have to travel across the woods and meet foes that will get in your way, in order to find a special item to defeat the king and sneak through his guards and fulfil your purpose as an unknown hero.
+
 ## User Requirements
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 rooms for individual programmers,  12 rooms for a team of two and 16 rooms for a team of 3.  
