@@ -50,6 +50,8 @@ These walkthroughs should include*
 
 1. There was an error message when typing 'Go'
 
+2. Where to go when the path is blocked is with a non-capital letter and not a capital. for example, 'go West' the path is open to others, when the path is blocked its usually 'go west'.
+
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
 
