@@ -41,7 +41,9 @@ The design must be an extension of this basic design.
 | 09 | Shop Items | buy Sword | The item has been brought | The item has been brought |
 | 10 | Shop Items | buy Sheild | The item has been | The item has been brought |
 | 11 | Drop | drop Sword | Item has been dropped | The item has been dropped |
-| 12 | 
+| 12 | Fight | fight Bandit | You have beaten this opponent | You have beaten this opponent |
+| 13 | Directions | go Back | You are in the woods | You are in the woods | When I defeat the bandit and go south into the caves then I have to type 'go Back' to go back to the woods and also the exit will open as well. |
+| 14 |
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
