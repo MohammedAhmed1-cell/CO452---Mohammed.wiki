@@ -30,9 +30,18 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 |   |  |  |  | |    
-| 02 |  |  |  |  | |    
-| 03 |  |  |  |  | |    
+| 01 | Directions  | 'go Door' | Door has been opened | Exit has been opened, You are in East end | |    
+| 02 | Directions (misspelled) | 'go Esat' | Exit has been blocked | Exit has been blocked | |    
+| 03 | Directions | go East | You are in City Hall | you are in City Hall | |
+| 04 | Directions | go north | Exit has been blocked | Exit has been blocked|
+| 05 | Start | void main() | You are in Safehouse | You are in Safehouse| You are supposed to start in the safehouse |
+| 06 | Item | take Money | The item has been taken | The item has been taken | When you go into the bank |
+| 07 | Item | take Item | n/a | No such item has been taken | This is when I was in the safehouse and I thought I could take the hidden blade |
+| 08 | Direction | go west | You are in the west end of the street | When I inputted 'go West' I went to the city centre then I inputed 'go west' without the capital letter for 'West', I ended up at the west end of the street.
+| 09 | Shop Items | buy Sword | The item has been brought | The item has been brought |
+| 10 | Shop Items | buy Sheild | The item has been | The item has been brought |
+| 11 | Drop | drop Sword | Item has been dropped | The item has been dropped |
+| 12 | 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
