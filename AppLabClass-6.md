@@ -37,7 +37,7 @@ The design must be an extension of this basic design.
 | 05 | Start | void main() | You are in Safehouse | You are in Safehouse| You are supposed to start in the safehouse |
 | 06 | Item | take Money | The item has been taken | The item has been taken | When you go into the bank |
 | 07 | Item | take Item | n/a | No such item has been taken | This is when I was in the safehouse and I thought I could take the hidden blade |
-| 08 | Direction | go west | You are in the west end of the street | When I inputted 'go West' I went to the city centre then I inputed 'go west' without the capital letter for 'West', I ended up at the west end of the street.
+| 08 | Direction | go west | You are in the west end of the street |You are in the west end of the street | When I inputted 'go West' I went to the city centre then I inputed 'go west' without the capital letter for 'West', I ended up at the west end of the street.
 | 09 | Shop Items | buy Sword | The item has been brought | The item has been brought |
 | 10 | Shop Items | buy Sheild | The item has been | The item has been brought |
 | 11 | Drop | drop Sword | Item has been dropped | The item has been dropped |
