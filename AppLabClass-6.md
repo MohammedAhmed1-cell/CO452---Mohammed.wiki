@@ -44,7 +44,13 @@ The design must be an extension of this basic design.
 | 12 | Fight | fight Bandit | You have beaten this opponent | You have beaten this opponent |
 | 13 | Directions | go Back | You are in the woods | You are in the woods | When I defeat the bandit and go south into the caves then I have to type 'go Back' to go back to the woods and also the exit will open as well. |
 | 14 | Negotiate | negotiate Insideman | You need to get to the caves etc..| You need to get to the caves etc..|
-| 15 | 
+| 15 | Score | fight Bandit | Your score is, 50 | Your score is 50 |
+| 16 | Score | take Cloak | Your score is, 15 | Your score is, 15 |
+| 17 | Energy | fight Guard | Energy lost 10 | Your energy is, 90 |
+| 18 | Energy | fight Bandit | Energy lost 50 | Your energy is, 50 | With the energy you start off at 100 |
+| 19 | When the game ends | fight King | You have killed the king etc... | You have killed the king etc... | This is when you enter the castle and fight the king and after you have beaten the game and get a message |
+| 20 | Quit | quit | The game stops | When you type in quit the whole terminal which stop where ever you are in the game. |
+
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
@@ -63,6 +69,13 @@ These walkthroughs should include*
 1. There was an error message when typing 'Go'
 
 2. Where to go when the path is blocked is with a non-capital letter and not a capital. for example, 'go West' the path is open to others, when the path is blocked its usually 'go west'.
+
+3. The map can be a quite a handful when going from room to room.
+
+4. For example when going north to the castle, it said 'The KingBlocks the exit' but it should have spacing
+between King Blocks.
+
+5. 
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
