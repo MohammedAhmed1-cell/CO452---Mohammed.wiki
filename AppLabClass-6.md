@@ -37,9 +37,9 @@ The map of my game (Mostly in command form)
 
 3 - Safehouse - 'go Door' - ('5' East end)
 
-4 - West end - 'go Door' - (0,Inn,'go North' - 1,Shop,'go South' - 9,City centre,'go East')
+4 - West end - 'go Door' - (0, Inn, 'go North' - 1, Shop, 'go South' - 9, City centre, 'go East')
 
-5 - East end - 'go Door' - (3,Safehouse,'go North' - 2,Bank,'go South' - 9,City centre,'go West' - 6,City hall,'go East')
+5 - East end - 'go Door' - (3, Safehouse, 'go North' - 2, Bank, 'go South' - 9, City centre, 'go West' - 6, City hall, 'go East')
 
 6 - City hall - (5, East end)
 
