@@ -49,7 +49,7 @@ The design must be an extension of this basic design.
 | 17 | Energy | fight Guard | Energy lost 10 | Your energy is, 90 |
 | 18 | Energy | fight Bandit | Energy lost 50 | Your energy is, 50 | With the energy you start off at 100 |
 | 19 | When the game ends | fight King | You have killed the king etc... | You have killed the king etc... | This is when you enter the castle and fight the king and after you have beaten the game and get a message |
-| 20 | Quit | quit | The game stops | When you type in quit the whole terminal which stop where ever you are in the game. |
+| 20 | Quit | quit | The game stops || When you type in quit the whole terminal which stop where ever you are in the game. |
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
