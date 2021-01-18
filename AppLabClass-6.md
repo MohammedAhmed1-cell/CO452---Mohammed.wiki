@@ -26,6 +26,19 @@ The game prototype must include the following new features:-
 The design must be an extension of this basic design.   
 ![](https://github.com/MohammedAhmed1-cell/CO452---Mohammed/blob/master/App%2006/Screenshot%202020-12-08%20at%2011.20.58.png)
 *The student should include a more detailed Class Diagram *
+
+The map of my game (Mostly in command form)
+
+0 - Inn - 'go Door' - ('4' West end)
+1 - Shop - 'go Door' - ('4' West end)
+2 - Bank - 'go Door' - ('5' East end)
+3 - Safehouse - 'go Door' - ('5' East end)
+4 - West end - 'go Door' - (0,Inn,'go North' - 1,Shop,'go South' - 9,City centre,'go East')
+5 - East end - 'go Door' - (3,Safehouse,'go North' - 2,Bank,'go South' - 9,City centre,'go West' - 6,City hall,'go East')
+6 - City hall - (5, East end)
+7 - (8, Barracks)
+8
+
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
