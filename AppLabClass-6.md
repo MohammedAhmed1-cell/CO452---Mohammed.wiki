@@ -76,7 +76,7 @@ The map of my game (Mostly in command form)
 | 17 | Energy | fight Guard | Energy lost 10 | Your energy is, 90 |
 | 18 | Energy | fight Bandit | Energy lost 50 | Your energy is, 50 | With the energy you start off at 100 |
 | 19 | When the game ends | fight King | You have killed the king etc... | You have killed the king etc... | This is when you enter the castle and fight the king and after you have beaten the game and get a message. |
-| 20 | Finishing the game | quit | The game finishes | The game finishes | When you enter 'quit' the whole terminal stops and you can quit at any point in the game. |
+| 20 | Finishing the game | quit/fight King | The game finishes | The game finishes | When you enter 'quit' the whole terminal stops and you can quit at any point in the game and when you input 'fight King' that also stops the game. |
 
 
 ## Game Walkthroughs (Testing 40% of total)
