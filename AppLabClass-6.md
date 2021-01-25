@@ -63,7 +63,7 @@ The map of my game (Mostly in command form)
 | 04 | Directions | go north | Exit has been blocked | Exit has been blocked|
 | 05 | Start | void main() | You are in Safehouse | You are in Safehouse| You are supposed to start in the safehouse |
 | 06 | Item | take Money | The item has been taken | The item has been taken | When you go into the bank |
-| 07 | Item | take Item | n/a | No such item has been taken | This is when I was in the safehouse and I thought I could take the hidden blade |
+| 07 | Item | take blade | The item has been taken | The item has been taken | When you take the blade it will say you haven taken item and a description of the blade. |
 | 08 | Direction | go west | You are in the west end of the street |You are in the west end of the street | When I inputted 'go West' I went to the city centre then I inputed 'go west' without the capital letter for 'West', I ended up at the west end of the street.
 | 09 | Shop Items | buy Sword | The item has been brought | The item has been brought |
 | 10 | Shop Items | buy Sheild | The item has been | The item has been brought |
@@ -78,7 +78,14 @@ The map of my game (Mostly in command form)
 | 19 | When the game ends | fight King | You have killed the king etc... | You have killed the king etc... | This is when you enter the castle and fight the king and after you have beaten the game and get a message. |
 | 20 | Finishing the game | quit/fight King | The game finishes | The game finishes | When you enter 'quit' the whole terminal stops and you can quit at any point in the game and when you input 'fight King' that also stops the game. |
 | 21 | Room | show | you're at etc... | you're at etc... | When in a room it will show a short description of where you are if you type in 'show', it will then show a full description of the room and where to go. |
-| 22 |
+| 22 | Negotiate | what | Insideman dialogue | Insideman dialogue | When speaking to the indsideman he will tell you about the special item that he wants you retrieve, when saying 'what' the dialogue will continue. |
+| 23 | Negotiate | where | Yes indeed, I can give you a clue etc.. | Yes indeed, I can give you a clue etc.. | When saying where the insideman will give you the location of the bow. |
+| 24 | Item | show map | Map of the city | Map of the city | With the map you can take it from the insideman and when typing 'show map' it will show a layout of the city. |
+| 25 | Bandit | runaway | You have successfully escaped | You have successfully escaped | When facing the bandit unarmed you will have the option to runway. |
+| 26 | Bandit | fight bandit (when unarmed) | You do not have the right weapons... | You do not have the right weapons... | When you fight the bandit unarmed the game will tell you to get weapons. |
+| 27 | King | fight king (without blade) | The king dodged your attack... | The king dodged your attack... | You will have to take your hidden blade from the safehouse when leaving. |
+| 28 | Insideman (Bow) | give Bow | You need to get to the caves... | You need to get to the caves... | When retrieving the bow, then you you have to go to the city hall and give the bow, the insideman will tel where to get the cloak. |
+| 29 | Money | take Money | The item has been taken, Coins: 500 | The item has been taken, Coins: 500 | When taking the money/coins it will say the amount you have taken, so 500 coins it will show in your inventory. |   
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
