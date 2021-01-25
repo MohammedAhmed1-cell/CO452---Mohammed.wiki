@@ -113,7 +113,7 @@ These walkthroughs should include*
 4. For example when going north to the castle, it said 'The KingBlocks the exit' but it should have spacing
 between King Blocks.
 
-5. 
+5. There are commands that don't need capitals letters but there are some that do, when playing game.
 
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
