@@ -77,7 +77,8 @@ The map of my game (Mostly in command form)
 | 18 | Energy | fight Bandit | Energy lost 50 | Your energy is, 50 | With the energy you start off at 100 |
 | 19 | When the game ends | fight King | You have killed the king etc... | You have killed the king etc... | This is when you enter the castle and fight the king and after you have beaten the game and get a message. |
 | 20 | Finishing the game | quit/fight King | The game finishes | The game finishes | When you enter 'quit' the whole terminal stops and you can quit at any point in the game and when you input 'fight King' that also stops the game. |
-
+| 21 | Room | show | you're at etc... | you're at etc... | When in a room it will show a short description of where you are if you type in 'show', it will then show a full description of the room and where to go. |
+| 22 |
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
