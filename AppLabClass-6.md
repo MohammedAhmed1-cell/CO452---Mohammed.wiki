@@ -85,7 +85,9 @@ The map of my game (Mostly in command form)
 | 26 | Bandit | fight bandit (when unarmed) | You do not have the right weapons... | You do not have the right weapons... | When you fight the bandit unarmed the game will tell you to get weapons. |
 | 27 | King | fight king (without blade) | The king dodged your attack... | The king dodged your attack... | You will have to take your hidden blade from the safehouse when leaving. |
 | 28 | Insideman (Bow) | give Bow | You need to get to the caves... | You need to get to the caves... | When retrieving the bow, then you you have to go to the city hall and give the bow, the insideman will tel where to get the cloak. |
-| 29 | Money | take Money | The item has been taken, Coins: 500 | The item has been taken, Coins: 500 | When taking the money/coins it will say the amount you have taken, so 500 coins it will show in your inventory. |   
+| 29 | Money | take Money | The item has been taken, Coins: 500 | The item has been taken, Coins: 500 | When taking the money/coins it will say the amount you have taken, so 500 coins it will show in your inventory. |
+| 30 | Insideman (pay) | pay insideman | You need to get to the caves..., Coins: 400 | You need to get to the caves..., Coins: 400 | When you pay the insideman you will get the information and lose 100 coins. |
+| 31 | Food | eat Food | You have eaten food, (energy gained 50) | You have eaten food, (energy gained 50) | When eaten the food you will gain 50 energy. If your energy is at 50 it will then add 50 to your current energy. |    
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
